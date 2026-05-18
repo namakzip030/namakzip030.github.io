@@ -690,12 +690,21 @@ section {
     box-shadow: 0 5px 15px var(--shadow-light);
     transition: var(--transition-normal);
     border-left: 4px solid var(--wood-light);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
 }
 
 .menu-item:hover {
     transform: translateX(10px);
     box-shadow: 0 10px 25px var(--shadow-medium);
     border-left-color: var(--wood-primary);
+}
+
+.item-info {
+    flex: 1;
+    min-width: 0;
 }
 
 .item-info h4 {
@@ -709,6 +718,22 @@ section {
     color: var(--text-secondary);
     font-size: var(--font-size-sm);
     line-height: 1.6;
+}
+
+.item-image {
+    flex: 0 0 116px;
+    width: 116px;
+    aspect-ratio: 1;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--shadow-light);
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
 }
 
 /* News Section */
@@ -1223,6 +1248,16 @@ section {
     .btn {
         padding: var(--spacing-sm) var(--spacing-md);
         font-size: var(--font-size-sm);
+    }
+
+    .menu-item {
+        gap: var(--spacing-md);
+        padding: var(--spacing-md);
+    }
+
+    .item-image {
+        flex-basis: 88px;
+        width: 88px;
     }
     
     .hero-buttons {
